@@ -9,6 +9,6 @@ These drafts ask how much symmetry could follow from limited information about m
 
 The second argument has two supporting calculations. [Rigidity](rigidity.md) asks whether the area tensor forces the same coupling in every plane. [Static cost](static-cost.md) estimates the energy penalty for extra spin modes, including when a charged mode has negative signed mass.
 
-Both routes leave **four** possible numbers of matrix directions, $2,3,5,9$. They assume matrix coordinates, a kinetic metric and a restricted form of interaction. Neither derives a background-independent theory or explains why nature would select the nine-direction case.
+Both routes leave **four** possible numbers of matrix directions, $`2,3,5,9`$. They assume matrix coordinates, a kinetic metric and a restricted form of interaction. Neither derives a background-independent theory or explains why nature would select the nine-direction case.
 
 [Run the checks](../checks/) · [Back to the collection](../README.md)
