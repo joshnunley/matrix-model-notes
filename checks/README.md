@@ -1,6 +1,6 @@
 # Running the calculations
 
-Run these commands from the repository root. The short suite uses Python 3.12 and NumPy. On macOS or Linux, use a virtual environment.
+Run these commands from the repository root. The short suite uses Python 3.12, NumPy, SymPy and mpmath. On macOS or Linux, use a virtual environment.
 
 ```sh
 python3.12 -m venv .venv
@@ -20,6 +20,20 @@ The runner stops on the first failure. Keep assertions enabled. Allow about a mi
 | [charges.py](charges.py) | Check the charge squares and certify kernel dimensions $`1,2,4,8,16`$ on the five specified systems. |
 | [free_pair.py](free_pair.py) | Minimize over neutral oscillator and fermion states and compare the full slow spin matrix with the static formula. |
 | [overlaps.py](overlaps.py) | Compare the signed energy formula with an independent sum over complementary projections in 151 cases. |
+| [pfaffian.py](pfaffian.py) | Reduce the nine-pulse determinant by two maps modulo five. The residues are 0 and 1. |
+| [harmonic.py](harmonic.py) | Check the degree-nine phase by rational sums and independent frequency calculations. |
+| [gravity.py](gravity.py) | Compare exact tree counts and ordered products. The seven-leg fixture gives 4,905,287,266. |
+| [trial_sphere.py](trial_sphere.py) | Check angular spectra and 80 derivatives of the trial spin state. |
+| [rotations.py](rotations.py) | Check the two-point rotation and its energy estimate through rank five. |
+| [torus.py](torus.py) | Check an inverse-moment bound for a nonplanar torus through rank 14. |
+| [waves.py](waves.py) | Solve the kernel over the rationals and check all 189 basis tensors. |
+| [ordering.py](ordering.py) | Test the trace obstruction of −2 at two colors and the corrected contacts. |
+| [tidal.py](tidal.py) | Compare the response pairings of 522 coherent sources and test a change of sign. |
+| [breakup.py](breakup.py) | Resolve the two outgoing spins in 65,536 states and check conditional species fractions. |
+| [torsion.py](torsion.py) | Verify that all 36 refinements in the six-sector test give order 72. |
+| [covers.py](covers.py) | Compare a lattice sum with a divisor series and insert a known cover defect. |
+| [flux.py](flux.py) | Check composite residue blocks, diagonal restrictions and prime colorings. |
+| [relations.py](relations.py) | Enumerate small boundary contractions and compare second moments with exact values. |
 
 The checks use fixed seeds where sampling is needed. Floating-point residuals can vary. Agreement tests the stated finite calculations. The derivations and their physical assumptions still need independent scrutiny.
 

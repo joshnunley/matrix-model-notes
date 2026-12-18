@@ -1,4 +1,4 @@
-"""Run the short checks with just NumPy. Exit on the first failure."""
+"""Run the short checks in separate processes. Exit on the first failure."""
 
 import os
 import subprocess
@@ -28,6 +28,20 @@ def main():
         "transfer",
         "free_pair",
         "overlaps",
+        "pfaffian",
+        "harmonic",
+        "flux",
+        "torsion",
+        "covers",
+        "tidal",
+        "breakup",
+        "gravity",
+        "waves",
+        "ordering",
+        "relations",
+        "trial_sphere",
+        "rotations",
+        "torus",
     ]
     start = time.perf_counter()
     for name in checks:

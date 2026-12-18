@@ -46,4 +46,6 @@ Berenstein and Dzienkowski already introduced the [three-matrix index](https://a
 
 The bound is on the bosonic potential alone. A small total energy in a supersymmetric quantum system need not provide it. There is no assertion here about time evolution, stability of a quantum membrane or the emergence of the ambient space.
 
+[Quantum preparation](quantum/) treats a separate upper bound for trial states in the interacting model.
+
 [Back to the collection](../README.md)
