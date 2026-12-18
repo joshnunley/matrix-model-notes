@@ -4,6 +4,7 @@ Run with python checks/membranes.py. No files, network or data sets needed.
 """
 
 from fractions import Fraction
+from itertools import pairwise
 from math import exp, pi, sqrt
 
 import numpy as np
@@ -148,9 +149,75 @@ def blocks():
     print("Opposite orientations cancel. Optimal fraction on 1% grid = 1/5, cost = 50.")
 
 
+def torus_records(k, radii):
+    """Classical trace and oriented area by two one-dimensional quadratures."""
+    t = 2 * pi * np.arange(1024) / 1024
+    circle = np.stack((np.cos(t), np.sin(t)))
+    tangent = np.stack((-np.sin(t), np.cos(t)))
+    phases, integrals = [], []
+    for radius, wave in zip(radii, k.reshape(2, 2)):
+        phase = np.exp(1j * radius * (wave @ circle))
+        phases.append(phase.mean())
+        integrals.append(2 * pi * radius * (tangent @ phase) / len(t))
+    return phases[0] * phases[1], np.outer(*integrals)
+
+
+def torus_limits():
+    """Check projection, multiplicity and energy beyond three coordinates."""
+    radii = 1.5, 0.75
+    wave_vectors = np.random.default_rng(3024).normal(size=(4, 4))
+    records = [torus_records(k, radii) for k in wave_vectors]
+
+    for winding in (1, -1, 2, -2, 3):
+        mass = 4 * pi**2 * radii[0] * radii[1] * abs(winding)
+        target = mass**2 / (8 * pi**2)
+        errors = []
+        for n in (32, 64, 128, 256):
+            # Clock times shift equals exp(-2 pi i winding/n) times shift times clock.
+            clock = np.diag(np.exp(2j * pi * np.arange(n) / n))
+            shift = np.roll(np.eye(n), -winding, axis=0)
+            x = []
+            for radius, u in zip(radii, (clock, shift)):
+                x.extend(
+                    (radius * (u + u.conj().T) / 2, radius * (u - u.conj().T) / (2j))
+                )
+            x = np.stack(x)
+            # Within either circle the bracket vanishes. Only four components remain.
+            c = (n / 1j) * (x[:2, None] @ x[2:] - x[2:] @ x[:2, None])
+            energy = np.vdot(c, c).real / (2 * n)
+            assert_allclose(energy / target, np.sinc(winding / n) ** 2, rtol=1e-11)
+            discrepancy = np.zeros(2)
+            for k, (density, current_ref) in zip(wave_vectors, records):
+                lam, basis = np.linalg.eigh(np.einsum("i,iab->ab", k, x))
+                wave = (basis * np.exp(1j * lam)) @ basis.conj().T
+                current_n = 2 * pi * np.einsum("abij,ji->ab", c, wave) / n
+                discrepancy = np.maximum(
+                    discrepancy,
+                    [
+                        abs(np.trace(wave) / n - density),
+                        np.linalg.norm(current_n - winding * current_ref) / mass,
+                    ],
+                )
+            errors.append(discrepancy)
+            # Project to ((x0 + x2)/sqrt(2), x1, x3). The two lobes have
+            # opposite orientations. The central point is outside both.
+            projection = np.stack(((x[0] + x[2]) / sqrt(2), x[1], x[3]))
+            signs = [
+                index(projection, [sign * radii[0] / sqrt(2), 0, 0])
+                for sign in (-1, 0, 1)
+            ]
+            assert signs == [-winding, 0, winding]
+        assert all(np.all(b < a / 3) for a, b in pairwise(errors))
+        print(
+            f"4D torus, winding {winding:+d}, N={n}, projected indices {signs}, "
+            f"energy/limit {energy / target:.7f}, trace and area errors {errors[-1]}"
+        )
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O so assertions remain enabled.")
     finite_identities()
     sphere_limits()
     blocks()
+    torus_limits()

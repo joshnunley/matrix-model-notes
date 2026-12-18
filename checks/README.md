@@ -9,13 +9,13 @@ python -m pip install -r requirements.txt
 python checks/run.py
 ```
 
-The runner stops on the first failure. Keep assertions enabled. A reference run with NumPy 2.4.4 took about ten seconds. There are no network requests during the calculations.
+The runner stops on the first failure. Keep assertions enabled. Allow about a minute for the short checks. There are no network requests during the calculations.
 
 | Script | What to look for |
 | --- | --- |
 | [transfer.py](transfer.py) | Compare the two spectator contributions with a tree-level Einstein calculation for 48 sets of external data. Dropping an exchange term should spoil agreement. |
 | [sphere.py](sphere.py) | Check exchange factors, angular eigenvalues and the leading relative error approaching $`1.40696/N`$. |
-| [membranes.py](membranes.py) | Test finite resolvent identities, the spherical index and cancellation of opposite orientations. |
+| [membranes.py](membranes.py) | Check resolvent identities, orientation cancellation and the energy and index of a sphere and a two-torus embedded in four dimensions. |
 | [contact.py](contact.py) | Enclose the coefficient using the supplied rational integrals. The two readings should give $`0.0140555 \lt c \lt 9.82724`$. |
 | [charges.py](charges.py) | Check the charge squares and certify kernel dimensions $`1,2,4,8,16`$ on the five specified systems. |
 | [free_pair.py](free_pair.py) | Minimize over neutral oscillator and fermion states and compare the full slow spin matrix with the static formula. |
