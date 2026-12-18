@@ -30,7 +30,7 @@ Use radial functions $`a,b`$ smooth and compactly supported in a positive energy
  \end{aligned}
 ```
 
-**Conditional numerical interval** — $`0.0140555<c<9.82724`$. The interval spans nearly three orders of magnitude. Its potential use is the sign alone. It cannot determine a continuum coupling. The calculation never samples an exact scattering state at point energy.
+**Conditional numerical interval** — $`0.0140555 \lt c \lt 9.82724`$. The interval spans nearly three orders of magnitude. Its potential use is the sign alone. It cannot determine a continuum coupling. The calculation never samples an exact scattering state at point energy.
 
 ## What can be reproduced
 

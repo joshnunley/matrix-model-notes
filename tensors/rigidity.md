@@ -46,7 +46,7 @@ The symmetric matrices on $`S\oplus U`$ with off-diagonal blocks $`O_x,O_x^t`$ s
 
 In dimension four take the product of the four different Clifford generators on $`S\oplus U`$ and restrict to $`S`$. It is a symmetric involution commuting with every $`L_{ab}`$. If both signs occur, use the mean of the two separately normalized traces on its two eigenspaces. The four-distinct trace is then zero. This weighted contraction suffices for (A), which is an auxiliary linear test independent of the trace used in the Hamiltonian.
 
-If only one sign occurs, the span of $`L_{ab}`$ for distinct basis directions is three-dimensional. In fact each such matrix equals up to sign the matrix for the complementary pair. The three $`L_{1j}`$, $`j=2,3,4`$, are mutually anticommuting complex structures, and the product of two different ones is up to sign the third. At a fixed $`x`$, the linear map $`z\mapsto J_x J'_z`$ on $`x^\perp`$ takes values in this span since $`(v,u)=0`$ by constant length of $`W(x+t z,z)`$. It is injective, because $`(x,v)=-(z,\Omega_x z)<0`$ and $`O_v O_u^t`$ is invertible for $`z\ne0`$. Thus its image is the entire span. But conjugation by $`J_x`$ negates this image by differentiation of $`J_x^2=I`$. It must fix the product of any two negated matrices, a contradiction. This rules out the single-sign exception.
+If only one sign occurs, the span of $`L_{ab}`$ for distinct basis directions is three-dimensional. In fact each such matrix equals up to sign the matrix for the complementary pair. The three $`L_{1j}`$, $`j=2,3,4`$, are mutually anticommuting complex structures, and the product of two different ones is up to sign the third. At a fixed $`x`$, the linear map $`z\mapsto J_x J'_z`$ on $`x^\perp`$ takes values in this span since $`(v,u)=0`$ by constant length of $`W(x+t z,z)`$. It is injective, because $`(x,v)=-(z,\Omega_x z) \lt 0`$ and $`O_v O_u^t`$ is invertible for $`z\ne0`$. Thus its image is the entire span. But conjugation by $`J_x`$ negates this image by differentiation of $`J_x^2=I`$. It must fix the product of any two negated matrices, a contradiction. This rules out the single-sign exception.
 
 ## 3. Identify the two spaces
 
@@ -64,7 +64,7 @@ Here $`\rho`$ denotes the row weight, unrelated to the radial variable of the se
 
 ## 4. Bound the signed masses
 
-Set $`\kappa=1`$ by dilation. The mixed coefficient computed in §2 of the main note gives $`\ell_i=\mathrm{tr}\,(\rho G_i)`$, using skew symmetry of products of three distinct generators. For unit $`x`$, the eigenvalues of $`G_x`$ come in opposite pairs since a perpendicular generator exchanges its sign spaces. Therefore $`|\ell|<1`$. In a perpendicular orthonormal frame $`\{y_j\}_{j=1}^n`$ set
+Set $`\kappa=1`$ by dilation. The mixed coefficient computed in §2 of the main note gives $`\ell_i=\mathrm{tr}\,(\rho G_i)`$, using skew symmetry of products of three distinct generators. For unit $`x`$, the eigenvalues of $`G_x`$ come in opposite pairs since a perpendicular generator exchanges its sign spaces. Therefore $`|\ell| \lt 1`$. In a perpendicular orthonormal frame $`\{y_j\}_{j=1}^n`$ set
 
 ```math
  P=\sum_jG_{y_j}\rho G_{y_j},\qquad B_x^{\rm ext}=PG_x+G_xP,\qquad
@@ -83,7 +83,7 @@ To prove the upper bound first replace $`\rho`$ by $`u u^t`$ for a unit $`u`$ wi
 The product of three different symmetric Clifford matrices is skew. On the two sign spaces of $`G_x`$ the matrix $`P+G_xPG_x`$ is twice the compression of $`P`$. The projected vectors have Gram matrices $`(1\mp t)I/2`$. The upper bound there is therefore $`1\mp t`$, including when one projection vanishes. In operator form $`P+G_xPG_x\le I-tG_x`$. Averaging the bound in a spectral decomposition of $`\rho`$ gives
 
 ```math
- 0<G_x B_x^{\rm ext}\le I-\ell(x)G_x,\qquad
+ 0 \lt G_x B_x^{\rm ext}\le I-\ell(x)G_x,\qquad
  M_x\le I,\qquad \mathrm{tr}\,M_x=2n,\qquad
  I+M_x\ge(1-|\ell|)I.
 ```

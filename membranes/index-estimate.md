@@ -125,7 +125,7 @@ The same bound controls the contribution from $`E_t`$ above the cuts. Define the
  \mathcal P_m(A;a)=\frac1\pi\int_m^\infty P_t(a)\,dt .
 ```
 
-By (6), restoring the removed low part of the first-order term, then possibly discarding $`0<t<m`$ at cost $`C\mathrm{Tr}\,|B| V^{1/6}\sqrt m`$, yields
+By (6), restoring the removed low part of the first-order term, then possibly discarding $`0 \lt t \lt m`$ at cost $`C\mathrm{Tr}\,|B| V^{1/6}\sqrt m`$, yields
 
 ```math
  \int_K |I_A-\mathcal P_m|
@@ -137,7 +137,7 @@ This holds for any $`s>0,\ m\ge0`$ in the almost-everywhere sense. No uniform lo
 
 ## 4. Volume bound
 
-Use $`\mathrm{Tr}\,B^2=2\mathcal A^2/N`$, $`\mathrm{Tr}\,|B|\le 2\mathcal A`$. The commuting case $`\mathcal A=0`$ is immediate. Otherwise take $`s=\sqrt{\mathcal A/N}`$. The first two terms of (7) are bounded by $`C N s^3=C\mathcal A s`$. If $`V\ge s^3`$, take $`m=0`$ and use (6) to integrate $`P_t`$, splitting at $`t=V^{1/3}`$. This gives $`\int_K|\mathcal P_0|\le C\mathcal A V^{1/3}`$ and the error from (7) has the same bound. If $`V<s^3`$ simply use $`\int_K |I_A|\le NV\le\mathcal A V^{1/3}`$. This proves the first inequality of (1). Apply it to bounded subsets of the level set and increase the spatial cutoff to get the second. The global integral bound follows also by taking the support set, whose volume is at most $`C\mathcal A^{3/2}`$.
+Use $`\mathrm{Tr}\,B^2=2\mathcal A^2/N`$, $`\mathrm{Tr}\,|B|\le 2\mathcal A`$. The commuting case $`\mathcal A=0`$ is immediate. Otherwise take $`s=\sqrt{\mathcal A/N}`$. The first two terms of (7) are bounded by $`C N s^3=C\mathcal A s`$. If $`V\ge s^3`$, take $`m=0`$ and use (6) to integrate $`P_t`$, splitting at $`t=V^{1/3}`$. This gives $`\int_K|\mathcal P_0|\le C\mathcal A V^{1/3}`$ and the error from (7) has the same bound. If $`V \lt s^3`$ simply use $`\int_K |I_A|\le NV\le\mathcal A V^{1/3}`$. This proves the first inequality of (1). Apply it to bounded subsets of the level set and increase the spatial cutoff to get the second. The global integral bound follows also by taking the support set, whose volume is at most $`C\mathcal A^{3/2}`$.
 
 As a useful separate consequence, (7) with $`s=1/\sqrt N`$ gives, at fixed $`V`$,
 
@@ -169,7 +169,7 @@ This bound gives a controlled version of interpreting the integer index as the p
  G_t=(R+t^2)^{-1},
 ```
 
-because $`\partial_{a_k}R=-2(A_k-a_k I)`$ and the spin trace of two Pauli matrices is twice the Euclidean metric. On integrating $`P_t/\pi`$ for $`0<t<\infty`$, this yields the divergence above wherever $`R`$ is invertible. Its only possible singularities are actual simultaneous eigenvectors. Split off those joint scalar summands, which reduce each Hermitian matrix, have zero $`F`$ and contribute zero index away from their centers. The remaining $`R`$ is positive definite everywhere for each fixed tuple. There is no hidden point source at a removed summand.
+because $`\partial_{a_k}R=-2(A_k-a_k I)`$ and the spin trace of two Pauli matrices is twice the Euclidean metric. On integrating $`P_t/\pi`$ for $`0 \lt t \lt \infty`$, this yields the divergence above wherever $`R`$ is invertible. Its only possible singularities are actual simultaneous eigenvectors. Split off those joint scalar summands, which reduce each Hermitian matrix, have zero $`F`$ and contribute zero index away from their centers. The remaining $`R`$ is positive definite everywhere for each fixed tuple. There is no hidden point source at a removed summand.
 
 In (7) with $`m=0`$ the only spatial volume factor in comparing $`I`$ to $`\mathcal P_0`$ in the prior proof came from the discarded small $`t`$ part of $`P_t`$. Its signed combination uses $`\sum c_d d=0`$ with $`d=1,2,4`$, hence
 

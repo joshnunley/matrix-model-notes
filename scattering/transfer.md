@@ -5,7 +5,7 @@
 The label of a particle is a positive integer giving its longitudinal momentum in units of a common quantum. At fixed total $`N`$ consider distinct unordered pairs
 
 ```math
- C=(a,b),\qquad D=(c,d),\qquad 0<a<c\le d<b,\quad a+b=c+d=N .
+ C=(a,b),\qquad D=(c,d),\qquad 0 \lt a \lt c\le d \lt b,\quad a+b=c+d=N .
 ```
 
 No single permutation maps one pair to the other. A candidate low-energy mechanism is a third cluster carrying momentum between the two participants. The two choices of outgoing spectator turn out to matter even at the lowest order.
@@ -88,7 +88,7 @@ It survives both harmonic projections since it is nonzero on a pair of complex n
 
 ## 4. Phase and absolute normalization
 
-A separate conditional argument uses the following boundary recursions for $`a<b`$ and the distinct channels above.
+A separate conditional argument uses the following boundary recursions for $`a \lt b`$ and the distinct channels above.
 
 ```math
  \begin{aligned}

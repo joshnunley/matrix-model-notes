@@ -14,7 +14,7 @@ Take $`N\ge2`$, $`d\ge2`$, $`V=\mathbb R^d`$ and an even-dimensional real Euclid
 
 ```math
  F_{ij}=[X_i,X_j],\quad
- \mathcal V=\tfrac12\sum_{i<j}|F_{ij}|^2,\quad
+ \mathcal V=\tfrac12\sum_{i \lt j}|F_{ij}|^2,\quad
  Y(X)=-\sum_i A_i\otimes\mathrm{ad}\,X_i,\quad
  H=\tfrac12 P^2+\mathcal V+\tfrac i2\theta^tY(X)\theta.
 ```
@@ -44,7 +44,7 @@ First take $`P=X`$. This determines $`2W=Y(X)a(X)`$, so $`a\ne0`$. For any symme
 
 ```math
    A(x)a(y)=\langle x,y\rangle\lambda+h(x,y),\qquad
-                    W=-\sum_{i<j}h_{ij}\otimes F_{ij}.             \tag{2}
+                    W=-\sum_{i \lt j}h_{ij}\otimes F_{ij}.             \tag{2}
 ```
 
 In particular $`Y(X)a(P)-dW_X(P)=-\lambda\otimes G_{\rm orb}`$. Keeping this vertical derivative is important for the next test.
@@ -110,9 +110,9 @@ Equations (6) and (7) suffice, as the following square calculation shows. In par
 
 Here are the details.
 
-* The momentum square gives $`P^2/2`$. The mixed scalar from $`-\sum_{i<j}h_{ij}F_{ij}`$ and $`a(P)`$ is $`\sum_{ij}l_i\langle [X_i,X_j],P_j\rangle`$ by (7). Moving derivatives past this contraction gives no scalar divergence since the structure constants are alternating.
+* The momentum square gives $`P^2/2`$. The mixed scalar from $`-\sum_{i \lt j}h_{ij}F_{ij}`$ and $`a(P)`$ is $`\sum_{ij}l_i\langle [X_i,X_j],P_j\rangle`$ by (7). Moving derivatives past this contraction gives no scalar divergence since the structure constants are alternating.
 * Keep the output color of the bracket first when differentiating the quadratic term. Differentiating $`F_{ij}^c`$ in $`X_i^b`$ gives $`f_{cbe}X_j^e`$. Thus the term is $`i\sum_{ij} f_{cbe} X_j^e (a_i^t\theta_b)(h_{ij}^t\theta_c)`$, or $`i\sum_{ij}f_{ebc} X_j^e (a_i^t\theta_b)(h_{ji}^t\theta_c)`$. Symmetrizing the spin indices gives $`A_j-l_j I`$ by (8). This is exactly the Yukawa term and the spin part of the stated Gauss term.
-* The square of the multiplication term is $`\tfrac12\|\sum_{i<j}h_{ij}\otimes F_{ij}\|^2`$. The symmetric form $`h^th-I`$ on $`\Lambda^2V`$ is a four-form. Indeed it vanishes on squares of simple bivectors by (6). Polarize first in the second vector to kill pairs with the first vector repeated, then polarize in the first vector to get alternation in positions one and three. Along with alternation within each pair this suffices. Its contraction with $`\langle F_{ij},F_{kl}\rangle`$ vanishes by Jacobi and the invariant color metric. This leaves exactly $`\mathcal V`$.
+* The square of the multiplication term is $`\tfrac12\|\sum_{i \lt j}h_{ij}\otimes F_{ij}\|^2`$. The symmetric form $`h^th-I`$ on $`\Lambda^2V`$ is a four-form. Indeed it vanishes on squares of simple bivectors by (6). Polarize first in the second vector to kill pairs with the first vector repeated, then polarize in the first vector to get alternation in positions one and three. Along with alternation within each pair this suffices. Its contraction with $`\langle F_{ij},F_{kl}\rangle`$ vanishes by Jacobi and the invariant color metric. This leaves exactly $`\mathcal V`$.
 
 The four-form freedom is the elementary linear algebra behind [modifications of curvature operators that preserve sectional curvatures](https://arxiv.org/pdf/1403.2117#page=2). Here Jacobi makes it invisible to the full potential, while the interaction with the real fermions can still see it. Since $`Q`$ preserves singlets, (9) proves conservation there. This completes the converse, including the gapless cases. Nothing about the higher supercharges was used in this part.
 
@@ -140,7 +140,7 @@ One can impose the link condition entirely on physical states. Freeze a nonzero 
 
 Write $`e=s-2n`$. This is even. In units of the link frequency the $`2n`$ real transverse oscillators have ground energy $`n`$ and exciting net charge $`k`$ costs at least $`|k|`$. Each real two-plane is a pair of complex circular excitations with opposite charges. The fermion energy at occupation numbers $`m_j\in\{0,1\}`$ is $`\sum_j\lambda_j(m_j-1/2)`$ with the eigenvalues (10). The fermion charge is $`\sum_j m_j-s/2`$, with sign depending on root orientation. In the neutral sector the following states have energy zero. Leave the oscillators in their ground state, occupy the designated $`n`$ levels at $`-1`$ and choose any $`e/2`$ of the extra $`e`$ levels at $`l^t x`$. These are the lowest fermion energies at half filling since $`|l^tx|\le1`$. Changing the filling by $`k`$ can lower the fermion energy by at most $`|k|`$, so the neutral energy cannot be negative even using the oscillators.
 
-Consequently there are at least $`\binom e{e/2}`$ orthogonal neutral ground states, exactly this many if $`|l^t x|<1`$. For $`e=0`$ the sole fermion minimum on the **entire** Fock space has half filling and the oscillator ground is unique. Thus one neutral fast line at even a single direction forces $`e=0`$ and conversely. A neutral lowest energy of zero by itself does not. This concerns the frozen link only. It says nothing about a normalizable ground state of the full matrix dynamics.
+Consequently there are at least $`\binom e{e/2}`$ orthogonal neutral ground states, exactly this many if $`|l^t x| \lt 1`$. For $`e=0`$ the sole fermion minimum on the **entire** Fock space has half filling and the oscillator ground is unique. Thus one neutral fast line at even a single direction forces $`e=0`$ and conversely. A neutral lowest energy of zero by itself does not. This concerns the frozen link only. It says nothing about a normalizable ground state of the full matrix dynamics.
 
 ## 7. Which sizes survive?
 
@@ -152,7 +152,7 @@ Here is a direct verification of the full family using (6)–(9). For $`u\in S`$
  |p(u)|^2=(|a_+|^2-|b|^2)^2+4\sum_i(a_+^t L_i b)^2=|u|^4 ,
 ```
 
-where the sum runs over $`i<d`$. For unit $`u`$ let $`a(x)=A(x)u`$. It is isometric. Taking $`l=p(u)`$ gives $`a(l)=u`$ by orthogonal projection. Define $`h(x,y)=(A(x)A(y)-(x,y)I)u`$. It obeys (6) by the Clifford law, and the component (7) follows from the symmetry argument there. For $`z\perp a(V)`$, comparison of the quadratic coefficient in $`|p(u+t z)|^2=|u+t z|^4`$ gives $`l\cdot p(z)=|z|^2`$. Since $`|p(z)|=|z|^2`$, this implies $`p(z)=l|z|^2`$. Polarizing gives exactly the missing $`Z,Z`$ block in (8).
+where the sum runs over $`i \lt d`$. For unit $`u`$ let $`a(x)=A(x)u`$. It is isometric. Taking $`l=p(u)`$ gives $`a(l)=u`$ by orthogonal projection. Define $`h(x,y)=(A(x)A(y)-(x,y)I)u`$. It obeys (6) by the Clifford law, and the component (7) follows from the symmetry argument there. For $`z\perp a(V)`$, comparison of the quadratic coefficient in $`|p(u+t z)|^2=|u+t z|^4`$ gives $`l\cdot p(z)=|z|^2`$. Since $`|p(z)|=|z|^2`$, this implies $`p(z)=l|z|^2`$. Polarizing gives exactly the missing $`Z,Z`$ block in (8).
 
 Hence (9) applies to every unit $`u`$. Extending linearly and polarizing gives
 

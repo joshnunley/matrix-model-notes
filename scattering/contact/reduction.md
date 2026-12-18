@@ -70,7 +70,7 @@ Use the largest-axis coordinates with two transverse rows $`Y`$ of length eight,
 
 The columns $`Q_{jd}`$ are the terms of order $`j\le7`$ and transverse polynomial degree $`d`$ obtained by multiplying the order-seven half-density series by $`\Delta^{-5/2}`$ and truncating. The vacuum means through those orders are specified in [contact_static.hpp](spin/contact_static.hpp). These means are analytic inputs to the recurrence. The Gram generator groups the resulting spin and differentiated columns into four parity classes.
 
-For each column the initial $`f_{jd}`$ is $`(1-v^4)^2`$ for $`v<1`$ and zero elsewhere. A witness row has fields `region index m n k coefficient`. The zero-based index selects $`(j,d)`$ in sorted order of the undifferentiated columns. Add the coefficient times $`\tau^{2m}v^n(v_1v_2)^k`$. Region 1 uses the whole chart. Region 0 multiplies this addition by $`(1-v)^2`$ and restricts it to $`v<1`$. Each file contains 1,420 variations. They are supplied as trial functions. Their optimality is immaterial to the inequality.
+For each column the initial $`f_{jd}`$ is $`(1-v^4)^2`$ for $`v \lt 1`$ and zero elsewhere. A witness row has fields `region index m n k coefficient`. The zero-based index selects $`(j,d)`$ in sorted order of the undifferentiated columns. Add the coefficient times $`\tau^{2m}v^n(v_1v_2)^k`$. Region 1 uses the whole chart. Region 0 multiplies this addition by $`(1-v)^2`$ and restricts it to $`v \lt 1`$. Each file contains 1,420 variations. They are supplied as trial functions. Their optimality is immaterial to the inequality.
 
 [The evaluator](evaluate.py) applies the differential expression to the full polynomial in each region, using exact rational polynomial operations. It integrates the finite part and weighted square after reducing the two transverse singular values. In particular the Euler derivative at fixed physical transverse position acts on a term of degree $`d`$, including the Gaussian and prefactor, by
 
@@ -95,7 +95,7 @@ Let $`(\cdot,\cdot)_0`$ be the spin and transverse contraction normalized by $`|
  \begin{aligned}
  d_{10} &=m_5-25165600027/832+3(m_4+2800560715/2288),\\
  \frac{b(\Psi)}{|S^8|d_0}
- &=\frac{\mathrm{FP}\,_{M\to\infty}\int_{r<M}\langle\Psi,H\Psi\rangle}
+ &=\frac{\mathrm{FP}_{M\to\infty}\int_{r \lt M}\langle\Psi,H\Psi\rangle}
           {|S^8|d_0}\\
  &\quad+2^{-17/2}\left[-\sum_{i=0}^{4}(P_i'(4),R_{12-i})_0-15d_{10}\right].
  \end{aligned}

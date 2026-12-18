@@ -7,17 +7,17 @@
 For $`N\to\infty`$ use $`d\ge3`$ fixed, usually nine, and put
 
 ```math
- \tau=N^{-1}\mathrm{Tr}\,,\quad C_{ij}=N[X_i,X_j]/i,\qquad
- \mathcal V_N=\frac12\sum_{i<j}\tau C_{ij}^2 .
+ \tau=N^{-1}\mathrm{Tr},\quad C_{ij}=N[X_i,X_j]/i,\qquad
+ \mathcal V_N=\frac12\sum_{i \lt j}\tau C_{ij}^2 .
 ```
 
 Assume
 
 ```math
- \sup_N\left(\sum_i\tau X_i^2+\mathcal V_N\right)<\infty . \tag{1}
+ \sup_N\left(\sum_i\tau X_i^2+\mathcal V_N\right) \lt \infty . \tag{1}
 ```
 
-In these units $`\mathcal V_N=N V(X)`$ with $`V(X)=\tfrac12\sum_{i<j}\mathrm{Tr}\,([X_i,X_j]^*[X_i,X_j])`$. This is a strong bound on the **potential**, independent of whether the full interacting quantum energy is small.
+In these units $`\mathcal V_N=N V(X)`$ with $`V(X)=\tfrac12\sum_{i \lt j}\mathrm{Tr}\,([X_i,X_j]^*[X_i,X_j])`$. This is a strong bound on the **potential**, independent of whether the full interacting quantum energy is small.
 
 Record the two tensors, using a real wave vector $`k`$,
 
@@ -30,7 +30,7 @@ Both are observable from a tuple up to simultaneous conjugation. The factor $`2\
 
 ```math
  \partial T=0,\qquad T=v\,\mu,\qquad
- \frac1{8\pi^2}\int\sum_{i<j}|v_{ij}|^2\,d\mu
+ \frac1{8\pi^2}\int\sum_{i \lt j}|v_{ij}|^2\,d\mu
  \le\liminf \mathcal V_N .\tag{3}
 ```
 
@@ -46,8 +46,8 @@ All lower limits below are taken along the converging subsequence.
 Indeed differentiate the interpolating product of unitaries and integrate a single commutator. Here and below $`\|\cdot\|_2`$ is normalized Frobenius. For any finite sum of plane waves $`p`$, the limits of $`\tau W_X(p)^* W_X(p)`$ thus agree with the limiting functional on $`|p|^2`$. Positivity and continuity at zero give a probability by Bochner's theorem. Its second moment is bounded by (1), using $`2(1-\cos s)/s^2\le1`$ in each axis and Fatou. Applying Cauchy–Schwarz over all antisymmetric components, with one copy of each increasing pair, gives
 
 ```math
- \left|2\pi\sum_{i<j}\tau C_{ij}W_X(p_{ij})\right|^2
- \le 8\pi^2\mathcal V_N \sum_{i<j}\tau W_X(p_{ij})^*W_X(p_{ij}) .
+ \left|2\pi\sum_{i \lt j}\tau C_{ij}W_X(p_{ij})\right|^2
+ \le 8\pi^2\mathcal V_N \sum_{i \lt j}\tau W_X(p_{ij})^*W_X(p_{ij}) .
 ```
 
 The limit extends to $`L^2(\mu)`$ by density of finite plane sums, since a finite measure vanishing on them has zero Fourier transform. This proves (3) by the Hilbert space representation theorem, with reality by adjunction. The current acts on two-forms by integrating their increasing components against these measures. It has finite mass even before any simplicity of the density, by equivalence of norms in fixed dimension. The exact identity $`\sum_i k_i t_{N,ij}=0`$ follows by commuting $`k\cdot X`$ through the exponential under the trace. Fourier inversion gives the zero boundary, so this is a normal current.

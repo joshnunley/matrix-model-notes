@@ -8,11 +8,11 @@ Run [the finite checks](../checks/membranes.py) from the repository root with `p
 
 ## Quantities and proposed result
 
-Let $`d\ge3`$ be fixed. At each size $`N`$ let $`X_1,\ldots,X_d`$ be Hermitian $`N\times N`$ matrices and set $`\tau_N=N^{-1}\mathrm{Tr}\,`$. Brackets in this folder mean the ordinary matrix commutator. Use $`\mathrm i^2=-1`$.
+Let $`d\ge3`$ be fixed. At each size $`N`$ let $`X_1,\ldots,X_d`$ be Hermitian $`N\times N`$ matrices and set $`\tau_N=N^{-1}\mathrm{Tr}`$. Brackets in this folder mean the ordinary matrix commutator. Use $`\mathrm i^2=-1`$.
 
 ```math
  C_{ij}=\frac{N}{\mathrm i}[X_i,X_j],\qquad
- \mathcal V_N=\frac12\sum_{i<j}\tau_N(C_{ij}^2).
+ \mathcal V_N=\frac12\sum_{i \lt j}\tau_N(C_{ij}^2).
 ```
 
 Assume uniform bounds on $`\mathcal V_N`$ and on $`\sum_i\tau_N X_i^2`$. The measurement at wave vector $`k\in\mathbb R^d`$ is

@@ -29,7 +29,7 @@ With $`c+d=N`$, $`x'=c/N`$, the two denominators in [the transfer formula](trans
               \frac{h(x')h(x)}{1-z^2},\qquad \sigma_{ab}=1+\delta_{ab}.
 ```
 
-Here both the direct and exchange terms on the same channel are included. To use the full grid $`x=a/N`$, $`1\le a<N`$, put $`F(x,n)=\sqrt{N\sigma_{ab}/2}\,u_{ab}(n)`$ for $`a\le b`$ and extend by exchange. This map is isometric for measure $`N^{-1}\sum_x d\nu(n)`$ with $`d\nu`$ probability on $`S^8`$. There are $`2/\sigma_{ab}`$ copies of a column. The resulting kernel is
+Here both the direct and exchange terms on the same channel are included. To use the full grid $`x=a/N`$, $`1\le a \lt N`$, put $`F(x,n)=\sqrt{N\sigma_{ab}/2}\,u_{ab}(n)`$ for $`a\le b`$ and extend by exchange. This map is isometric for measure $`N^{-1}\sum_x d\nu(n)`$ with $`d\nu`$ probability on $`S^8`$. There are $`2/\sigma_{ab}`$ copies of a column. The resulting kernel is
 
 ```math
           A_N(x',n';x,n)=\frac{P^9}{210}\,

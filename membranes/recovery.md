@@ -24,7 +24,7 @@ This is a static variational statement for the **bosonic** potential with freely
 
 Use finitely many closed connected oriented surfaces $`\Sigma_l`$, smooth maps $`x_l`$ to the ambient space and smooth positive measures $`\alpha_l`$ of respective masses $`p_l>0`$, with $`\sum_l p_l\le1`$. The maps need not be immersions. On each surface set $`\omega_l=2\pi\alpha_l/p_l`$. Quantize at size $`n_l`$ using a unital Hermitian quantization with the limits specified below, with $`n_l/N\to p_l`$ and total size at most $`N`$. For example use floors. Add scalar diagonal spectators for the remaining probability, choosing empirical distributions tending to the requested spectator measure. Vanishing leftover fractions may be placed at the origin. Use direct sums over these blocks.
 
-Here are the external quantization inputs. At fixed closed surface and $`\int\omega=2\pi`$, take maps $`Q_m`$ with $`\sup_m\|Q_m(f)\|<\infty`$ for each smooth $`f`$. For a block of dimension $`m`$ use the operator-norm limits
+Here are the external quantization inputs. At fixed closed surface and $`\int\omega=2\pi`$, take maps $`Q_m`$ with $`\sup_m\|Q_m(f)\| \lt \infty`$ for each smooth $`f`$. For a block of dimension $`m`$ use the operator-norm limits
 
 ```math
  Q_m(f)Q_m(g)-Q_m(fg)\to0,\qquad
@@ -39,7 +39,7 @@ On $`\Sigma_l`$ let $`J_l`$ be the positive area measure of the map, so its dens
 
 ```math
  \sum_l \frac{1}{2p_l}\int_{\Sigma_l}
- \sum_{i<j}\{x_i,x_j\}_{\omega_l}^2\frac{\omega_l}{2\pi}
+ \sum_{i \lt j}\{x_i,x_j\}_{\omega_l}^2\frac{\omega_l}{2\pi}
   =\frac1{8\pi^2}\sum_l\int_{\Sigma_l}
           \left(\frac{dJ_l}{d\alpha_l}\right)^2 d\alpha_l . \tag{3}
 ```

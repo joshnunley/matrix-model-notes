@@ -16,7 +16,7 @@ The runner stops on the first failure. Keep assertions enabled. A reference run 
 | [transfer.py](transfer.py) | Compare the two spectator contributions with a tree-level Einstein calculation for 48 sets of external data. Dropping an exchange term should spoil agreement. |
 | [sphere.py](sphere.py) | Check exchange factors, angular eigenvalues and the leading relative error approaching $`1.40696/N`$. |
 | [membranes.py](membranes.py) | Test finite resolvent identities, the spherical index and cancellation of opposite orientations. |
-| [contact.py](contact.py) | Enclose the coefficient using the supplied rational integrals. The two readings should give $`0.0140555<c<9.82724`$. |
+| [contact.py](contact.py) | Enclose the coefficient using the supplied rational integrals. The two readings should give $`0.0140555 \lt c \lt 9.82724`$. |
 | [charges.py](charges.py) | Check the charge squares and certify kernel dimensions $`1,2,4,8,16`$ on the five specified systems. |
 | [free_pair.py](free_pair.py) | Minimize over neutral oscillator and fermion states and compare the full slow spin matrix with the static formula. |
 | [overlaps.py](overlaps.py) | Compare the signed energy formula with an independent sum over complementary projections in 151 cases. |

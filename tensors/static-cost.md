@@ -10,7 +10,7 @@ at every unit direction $`e`$. This is a local coefficient. The argument passing
 
 ## 1. Slice and scaling
 
-View the $`SU(2)`$ coordinates as a real $`3\times d`$ matrix. On the open set where the largest singular value $`r`$ is simple, rotate the corresponding left singular axis to the third color. Write $`X_3=r e=Rx`$ for the spatial vector in this row. Choose its sign on the open hemisphere of the box. The two other rows $`Y_1,Y_2`$ lie in $`e^\perp`$ and have residual simultaneous color rotation. Use a local orthonormal tangent frame to write these as a $`2\times n`$ matrix $`Y`$. On a bounded transverse tube at large $`R`$ one has $`\|Y\|<r`$.
+View the $`SU(2)`$ coordinates as a real $`3\times d`$ matrix. On the open set where the largest singular value $`r`$ is simple, rotate the corresponding left singular axis to the third color. Write $`X_3=r e=Rx`$ for the spatial vector in this row. Choose its sign on the open hemisphere of the box. The two other rows $`Y_1,Y_2`$ lie in $`e^\perp`$ and have residual simultaneous color rotation. Use a local orthonormal tangent frame to write these as a $`2\times n`$ matrix $`Y`$. On a bounded transverse tube at large $`R`$ one has $`\|Y\| \lt r`$.
 
 The differential has horizontal parts $`dr,dY`$ with ordinary squares in a parallel frame at the point. Its remaining squared length is
 
@@ -51,7 +51,7 @@ Measure all terms below in units of $`1/\rho^2`$.
 * The covariance within each fast spin row is $`\langle\theta_{\alpha i}\theta_{\alpha j}\rangle=\delta_{ij}/2`$, since the real symmetric mass couples the two rows. Thus the mean square norm of each tilt is $`s/4`$. With the kinetic factor of one half and two tilts the contribution is $`s/4`$.
 * The occupied projector is $`(I-G_e)/2`$. Its derivative along a unit tangent $`y`$ is $`-G_y/2`$. The squared norm of the determinant derivative equals the squared Frobenius norm of the block mapping the occupied to the unoccupied space, since one-particle replacements are orthogonal. This is $`s/8`$ per angle, giving $`ns/16`$ after the kinetic factor.
 
-The subtraction from optimizing the fast state is the expectation of $`H_1 H_f^{-1}H_1`$ on the neutral ground line tensored with slow spin. For each summand $`H_1`$ creates one transverse quantum and changes one occupation. The physical denominator is $`g\rho(1+m)`$, strictly positive even if $`m<0`$. The combined state is neutral. Distinct oscillator coordinates are orthogonal and the inverse on this combination can be taken on the unshifted oscillator and occupation basis since the neutral projection commutes with $`H_f`$.
+The subtraction from optimizing the fast state is the expectation of $`H_1 H_f^{-1}H_1`$ on the neutral ground line tensored with slow spin. For each summand $`H_1`$ creates one transverse quantum and changes one occupation. The physical denominator is $`g\rho(1+m)`$, strictly positive even if $`m \lt 0`$. The combined state is neutral. Distinct oscillator coordinates are orthogonal and the inverse on this combination can be taken on the unshifted oscillator and occupation basis since the neutral projection commutes with $`H_f`$.
 
 The squared oscillator element is $`1/(2\rho)`$, the squared fast fermion element is $`1/2`$ and the squared coupling is $`g`$. The slow bilinear has symmetric matrix $`B_y(I+M_e)^{-1}B_y`$, so it contributes half the trace by anticommutation. Including both oscillator rows gives the following net coefficient.
 
@@ -74,7 +74,7 @@ Write $`s=2m`$, $`k=m-n`$ and $`h=s-2n=2k`$. By the [signed mass bound](rigidity
                                      -\mathrm{tr}\,(Z^t H Z)\big)
 ```
 
-for symmetric $`B`$ and positive $`H`$. It suffices to bound $`U`$ on unit pure rows $`\rho=uu^t`$ with $`|u^tG_x u|<1`$. A full rank density is a convex combination of such rows at the chosen $`x`$. Take the columns of $`\rho^{1/2}`$ times a generic orthogonal matrix, normalize each and weight by its squared length. Almost surely none is in either proper eigenspace of $`G_x`$.
+for symmetric $`B`$ and positive $`H`$. It suffices to bound $`U`$ on unit pure rows $`\rho=uu^t`$ with $`|u^tG_x u| \lt 1`$. A full rank density is a convex combination of such rows at the chosen $`x`$. Take the columns of $`\rho^{1/2}`$ times a generic orthogonal matrix, normalize each and weight by its squared length. Almost surely none is in either proper eigenspace of $`G_x`$.
 
 Put $`t=u^t G_x u`$. Use the two signs of $`G_x`$ and an orthonormal tangent frame to write
 
@@ -113,7 +113,7 @@ Consequently every unit vector of $`Q_1`$ has projection onto $`P`$ of norm at l
             4U\ge h(1-3r/4)\ge h/4,
 ```
 
-which proves the lower bound after averaging the pure rows. The uniform constant is sharp. For $`n=1`$ and $`r=1`$, $`P=Q_1`$ and $`Z=k`$. Approximate the pure label by positive definite densities in a direction with $`|t|<1`$. The denominator in the static term stays invertible, so the corresponding coefficients converge to $`h/16`$.
+which proves the lower bound after averaging the pure rows. The uniform constant is sharp. For $`n=1`$ and $`r=1`$, $`P=Q_1`$ and $`Z=k`$. Approximate the pure label by positive definite densities in a direction with $`|t| \lt 1`$. The denominator in the static term stays invertible, so the corresponding coefficients converge to $`h/16`$.
 
 ## 4. Direct proof of the identity
 

@@ -64,7 +64,7 @@ It follows that the error in the spatially tested trace at heat time $`t`$, befo
  \le C'_g f^2\sqrt t .
 ```
 
-The first kernel is integrable on the half-line. The second integrates to $`O(\min(t,t^{1/4}))`$. The lower heat integral costs $`C_g f^2 T`$. For $`0<f\le\sqrt N`$ take $`T=N^{1/4}/\sqrt f`$ and combine with the upper bound. The case $`f=0`$ is immediate. This proves (2).
+The first kernel is integrable on the half-line. The second integrates to $`O(\min(t,t^{1/4}))`$. The lower heat integral costs $`C_g f^2 T`$. For $`0 \lt f\le\sqrt N`$ take $`T=N^{1/4}/\sqrt f`$ and combine with the upper bound. The case $`f=0`$ is immediate. This proves (2).
 
 ## 2. From a divergence to the whole current
 

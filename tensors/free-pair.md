@@ -12,7 +12,7 @@ Use the [color, spin and Gauss conventions](one-charge.md) of the one-charge not
 
 ```math
  Q_u=\theta^t\left(\sum_i A_i u\otimes P_i-
-                   \sum_{i<j}W_{ij}u\otimes[X_i,X_j]\right),\qquad
+                   \sum_{i \lt j}W_{ij}u\otimes[X_i,X_j]\right),\qquad
  {\cal C}(\psi)=\sum_{a=1}^r\|Q_{e_a}\psi\|^2 .                       \tag{1}
 ```
 
@@ -29,7 +29,7 @@ The restriction to (1) is substantial. It rules out higher powers, nonlocal prob
 On an arbitrary regular patch use a real scalar bump, constant spin components in that frame and opposite scalar phases. Require equal costs after averaging over an orthonormal spin basis. Equivalently the scalar symbol linear in horizontal momentum vanishes. Indeed the derivative of the spin frame contributes zero to this difference after trace since the spin connection is traceless, and the scalar envelope derivative is real. Varying the bump and the phase tests every horizontal covector pointwise. Thus the quadratic vector field with components
 
 ```math
- D_k(X)=\sum_{i<j}(A_k,W_{ij})_F[X_i,X_j]
+ D_k(X)=\sum_{i \lt j}(A_k,W_{ij})_F[X_i,X_j]
 ```
 
 is vertical. At two colors put $`X_i=p_i U+q_i V`$ for two orthogonal independent colors, with independent $`p,q`$. The tuple is regular. Its vertical variations have spatial support in $`\mathrm{span}\,(p,q)`$. It follows that $`C(p,q)_k=(A_k,W(p,q))_F`$ lies in that plane. Hence
@@ -46,17 +46,17 @@ In the sum of squares, the mixed momentum term is $`X(\ell)\cdot G_{\rm orb}`$, 
  B^{\rm ext}_x=\sum_i(A_iW(x,e_i)^t+W(x,e_i)A_i^t).
 ```
 
-On singlets $`G_{\rm orb}=\tfrac i2[\theta,\theta]`$. Thus the physical scalar Hamiltonian has kinetic term $`P^2/2`$ and potential $`\frac12\|\sum_{i<j}W_{ij}\otimes[X_i,X_j]\|_F^2`$. Its spin term uses $`Y(X)=-\sum_iB_i\otimes\mathrm{ad}\,X_i`$ in $`\tfrac i2\theta^tY\theta`$, with $`B_x=B^{\rm ext}_x+\ell(x)I`$. The reversal assumption excludes a physical magnetic term in this convention. A charge-dependent change of phase may affect the reversal convention.
+On singlets $`G_{\rm orb}=\tfrac i2[\theta,\theta]`$. Thus the physical scalar Hamiltonian has kinetic term $`P^2/2`$ and potential $`\frac12\|\sum_{i \lt j}W_{ij}\otimes[X_i,X_j]\|_F^2`$. Its spin term uses $`Y(X)=-\sum_iB_i\otimes\mathrm{ad}\,X_i`$ in $`\tfrac i2\theta^tY\theta`$, with $`B_x=B^{\rm ext}_x+\ell(x)I`$. The reversal assumption excludes a physical magnetic term in this convention. A charge-dependent change of phase may affect the reversal convention.
 
 ## 3. A one-sided threshold
 
-Use $`SU(2)`$, with generators the Pauli matrices divided by $`\sqrt 2`$ and color structure constant $`g=\sqrt2`$. For this calculation subscripts $`1,2,3`$ on $`X`$ denote **color rows** in $`\mathbb R^d`$. On the [largest singular axis slice](static-cost.md) put $`X_3=R x`$ and $`X_1=Y_1,X_2=Y_2`$ transverse to $`x`$. Fix one bounded Lipschitz domain $`D`$ whose closure lies in an open half-space $`a\cdot x>0`$ through the origin. Write $`b=\sup_D|x|`$ and $`\lambda_D`$ for the lowest Dirichlet eigenvalue of $`-\Delta/2`$ on $`D`$. Use physical normalized smooth singlets supported in $`x\in D`$, $`|Y|<L`$ for any one fixed $`L>0`$, including the gauge copies. The transverse wall is much further than the eventual oscillator width. The slow probability density $`p_R(x)`$ includes the orbit measure and all internal modes.
+Use $`SU(2)`$, with generators the Pauli matrices divided by $`\sqrt 2`$ and color structure constant $`g=\sqrt2`$. For this calculation subscripts $`1,2,3`$ on $`X`$ denote **color rows** in $`\mathbb R^d`$. On the [largest singular axis slice](static-cost.md) put $`X_3=R x`$ and $`X_1=Y_1,X_2=Y_2`$ transverse to $`x`$. Fix one bounded Lipschitz domain $`D`$ whose closure lies in an open half-space $`a\cdot x>0`$ through the origin. Write $`b=\sup_D|x|`$ and $`\lambda_D`$ for the lowest Dirichlet eigenvalue of $`-\Delta/2`$ on $`D`$. Use physical normalized smooth singlets supported in $`x\in D`$, $`|Y| \lt L`$ for any one fixed $`L>0`$, including the gauge copies. The transverse wall is much further than the eventual oscillator width. The slow probability density $`p_R(x)`$ includes the orbit measure and all internal modes.
 
 Along some $`R\to\infty`$ suppose there are such states with
 
 ```math
  \liminf\int_D\sqrt{p_R(x)}\,dx>0,\qquad
- \limsup R^2{\cal C}(\psi_R)<\lambda_D+\frac1{8b^2}.                 \tag{2}
+ \limsup R^2{\cal C}(\psi_R) \lt \lambda_D+\frac1{8b^2}.                 \tag{2}
 ```
 
 The first number is a scalar measure of spread. It allows arbitrary shapes, mixed fast and slow wavefunctions, and even a component concentrating on exceptional directions. The second compares to a free particle placed in the same expanding region. The simpler upper bound $`\le\lambda_D`$ suffices. Neither statement refers to a prescribed oscillator, polarization, phase shift, sign of a fermion mass or equality between different probe labels. Ordinary finite energy without the $`R^{-2}`$ precision is insufficient.
@@ -106,7 +106,7 @@ In the scaled energy $`R^2{\cal C}`$ the leading term is $`\varepsilon^{-2}H_f`$
                \int_D\delta(x)p_R(x)\,dx\to0.                     \tag{5}
 ```
 
-Here $`\langle H_f\rangle\le C\varepsilon\sqrt{1+\langle H_f\rangle}+O(\varepsilon^2)`$ suffices. The first condition of (2) forces the zero set of $`\delta`$ to have positive volume. Otherwise Cauchy–Schwarz on $`\{\delta<\eta\}`$ and (5) on its complement would make the integral of $`\sqrt{p_R}`$ tend to zero as $`\eta\downarrow0`$.
+Here $`\langle H_f\rangle\le C\varepsilon\sqrt{1+\langle H_f\rangle}+O(\varepsilon^2)`$ suffices. The first condition of (2) forces the zero set of $`\delta`$ to have positive volume. Otherwise Cauchy–Schwarz on $`\{\delta \lt \eta\}`$ and (5) on its complement would make the integral of $`\sqrt{p_R}`$ tend to zero as $`\eta\downarrow0`$.
 
 No analytic continuation of a possibly singular matrix **sign** is valid at this point. Instead set $`V_y=A_{\Omega_x y}`$ and $`W_y=W(x,y)`$ at fixed $`x`$. On the positive-volume set (4) gives $`W_y=J V_y`$, hence
 
@@ -128,7 +128,7 @@ A vector in $`\ker T`$ is killed by all $`A`$ and, by (6), all $`W`$. Thus $`T>0
 
 The [rigidity argument](rigidity.md) differentiates this identity and treats the exceptional four-dimensional trace. It gives $`\Omega_x=\kappa\rho\,P_{x^\perp}`$, $`J_x=G_{x/\rho}`$ and the first two identities of (3) hold. The remaining freedom includes the entire positive weight $`F F^t`$ of trace one. Rescale to coupling $`\kappa=1`$ below. This is a dilation of all positions by a constant with the corresponding change of $`R,L`$ and energy unit, leaving $`R^2{\cal C}`$ unchanged.
 
-The [weight calculation](rigidity.md) now gives $`|\ell|<1`$ and, at unit $`e`$,
+The [weight calculation](rigidity.md) now gives $`|\ell| \lt 1`$ and, at unit $`e`$,
 
 ```math
  G_e B^{\rm ext}_e>0,\qquad M_e=G_e B_e\le I,\qquad

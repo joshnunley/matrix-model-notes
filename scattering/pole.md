@@ -14,7 +14,7 @@ Use two lists $`\theta,\eta`$ on the graded tensor product. Rotate their labels 
  \begin{pmatrix} k_j\\ p' \end{pmatrix}
  =\begin{pmatrix}\gamma&s_0\\-s_0&\gamma\end{pmatrix}
  \begin{pmatrix} k_i\\ p \end{pmatrix},\qquad
- s_0=\sqrt{1-\gamma^2},\qquad 0<|\gamma|<1 .
+ s_0=\sqrt{1-\gamma^2},\qquad 0 \lt |\gamma| \lt 1 .
 ```
 
 Here $`p=P n`$, $`p'=P n'`$ with $`P>0`$ and unit $`n,n'`$. Write $`\mathcal R`$ for the continuous lift taking exit states to the entrance frame, starting with the identity at zero angle. It mixes the two lists by a real rotation on each pair of matching creation operators. We have
